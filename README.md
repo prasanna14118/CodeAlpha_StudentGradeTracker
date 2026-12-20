@@ -33,7 +33,7 @@ A polished, zero-dependency console application built in plain Java (JDK 17+) fo
 
 ---
 
-## 🚀 How to Run
+ ## 🚀 How to Run
 
 Requires **JDK 17 or higher** (no external libraries or build tools needed).
 
@@ -44,6 +44,15 @@ javac *.java
 # 2. Run the application
 java Main
 ```
+
+> **Windows users:** for the box-drawing characters and emojis to display correctly, use **Windows Terminal** and run:
+>
+> ```powershell
+> chcp 65001
+> [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+> javac -encoding UTF-8 *.java
+> java "-Dfile.encoding=UTF-8" "-Dstdout.encoding=UTF-8" Main
+> ```
 
 > **Tip:** Set `USE_COLOR = false` in `Ui.java` (or set the `NO_COLOR=1` environment variable) to switch to plain-text mode.
 
